@@ -1,3 +1,5 @@
+**English | [Ελληνικά](README.el.md)**
+
 # DoctorsSpot
 
 **Clinic management for independent doctors and their teams**
@@ -126,5 +128,7 @@ Reviewed revision `49b606a`. These results apply to the local build and its synt
 DoctorsSpot is an independently developed healthcare management application under active development. This portfolio documents a specific revision. It makes no claim of production readiness or regulatory compliance.
 
 Priorities for further work include practitioner-specific scheduling, account data export, smaller frontend bundles and broader integration testing with isolated services. Public demo activation and real email and SMS delivery require separate validation.
+
+Future development also includes a dedicated public-facing website integrated with the DoctorsSpot application, enabling patients to discover healthcare professionals, view practitioner profiles and request appointments directly through a connected platform.
 
 This repository contains documentation and synthetic media only. The application source and deployment configuration remain private.
