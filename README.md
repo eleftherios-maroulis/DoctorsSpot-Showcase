@@ -114,7 +114,7 @@ DoctorsSpot is a React single-page application. Each feature groups its views an
 
 ## Verification
 
-Reviewed revision `49b606a`. These results apply to the local build and its synthetic test environment.
+Verification performed in December 2026. These results apply to the reviewed local build and its synthetic test environment.
 
 | Check | Result and scope |
 | --- | --- |
