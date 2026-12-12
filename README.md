@@ -129,6 +129,6 @@ DoctorsSpot is an independently developed healthcare management application unde
 
 Priorities for further work include practitioner-specific scheduling, account data export, smaller frontend bundles and broader integration testing with isolated services. Public demo activation and real email and SMS delivery require separate validation.
 
-Future development also includes a dedicated public-facing website integrated with the DoctorsSpot application, enabling patients to discover healthcare professionals, view practitioner profiles and request appointments directly through a connected platform.
+Future development includes personalized professional websites for doctors, each with its own domain and direct integration with the DoctorsSpot application. Patients will be able to explore their doctor's services and submit appointment requests through the doctor's own website.
 
 This repository contains documentation and synthetic media only. The application source and deployment configuration remain private.
